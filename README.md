@@ -4,8 +4,8 @@
 
 [![官方网站](https://img.shields.io/badge/官方网站-www.kaimian.top-006EFF?style=flat-square)](https://www.kaimian.top)
 [![开面学堂](https://img.shields.io/badge/开面学堂-图文与视频教程-0958D9?style=flat-square)](https://www.kaimian.top/school)
-[![Windows 客户端](https://img.shields.io/badge/Windows_客户端-v1.0.32_正式版-0078D6?style=flat-square)](https://github.com/1yefeng/kaimian-job-interview-kit/releases/latest)
-[![macOS 客户端](https://img.shields.io/badge/macOS_客户端-v1.0.30_通用版-1D1D1F?style=flat-square)](https://github.com/1yefeng/kaimian-job-interview-kit/releases/latest)
+[![Windows 客户端](https://img.shields.io/badge/Windows_客户端-v1.0.32_正式版-0078D6?style=flat-square)](https://github.com/1yefeng/kaimian/releases/latest)
+[![macOS 客户端](https://img.shields.io/badge/macOS_客户端-v1.0.30_通用版-1D1D1F?style=flat-square)](https://github.com/1yefeng/kaimian/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 ## 一、开面是什么（产品定位与客户端下载）
@@ -15,16 +15,16 @@
 很多求职者找工作受挫，不是因为能力不行，而是卡在了一个个具体环节上：迷茫不知道投什么方向、空白简历憋不出第一段话、简历多两行死活压不进一页、海投几百份已读不回、收到面试邀约怕遇到刷指标的假招聘、线上面试被连环追问大脑空白、手握多份 Offer 算不清真实时薪与合同暗坑。
 
 本仓库同时提供两部分内容：
-1. **开面官方桌面客户端正式版分发与全功能实操索引**（在右侧 [Releases](https://github.com/1yefeng/kaimian-job-interview-kit/releases) 或开面官网均可直接下载安装包）；
+1. **开面官方桌面客户端正式版分发与全功能实操索引**（在右侧 [Releases](https://github.com/1yefeng/kaimian/releases) 或开面官网均可直接下载安装包）；
 2. **四大阶段 12 项求职难题开源实战手册**（含跨行能力迁移盘点表、各岗位简历改前改后原句、面试官四连追问拆解、多 Offer 真实时薪折算表、签字前必问 HR 清单与谈薪/延期/婉拒现成话术，可直接免费复制使用）。
 
 | 终端与入口 | 适用场景与核心能力 | 官方直达地址 |
 | :--- | :--- | :--- |
 | **在线网页端** | 免安装即开即用，覆盖全部 12 项核心求职功能与云端简历多版本同步 | [https://www.kaimian.top](https://www.kaimian.top) |
-| **Windows 桌面客户端** | 支持**多招聘平台前台可视化并行自动投递简历**、**线上面试直连扬声器与共享屏幕隐身辅助**、窗口置顶 | [GitHub Releases 下载](https://github.com/1yefeng/kaimian-job-interview-kit/releases/latest) ｜ [官网直链 (.exe)](https://www.kaimian.top/Client/Windows/%E5%BC%80%E9%9D%A2_1.0.32_x64-setup.exe) |
-| **macOS 桌面客户端** | Intel 与 Apple Silicon 通用安装包，支持多平台并行自动投递简历与深色专注辅助（首次安装拖入「应用程序」打开） | [GitHub Releases 下载](https://github.com/1yefeng/kaimian-job-interview-kit/releases/latest) ｜ [官网直链 (.dmg)](https://www.kaimian.top/Client/macOS/kaimian-1.0.30-production-universal.dmg) |
+| **Windows 桌面客户端** | 支持**多招聘平台前台可视化并行自动投递简历**、**线上面试直连扬声器与共享屏幕隐身辅助**、窗口置顶 | [GitHub Releases 下载](https://github.com/1yefeng/kaimian/releases/latest) ｜ [官网直链 (.exe)](https://www.kaimian.top/Client/Windows/%E5%BC%80%E9%9D%A2_1.0.32_x64-setup.exe) |
+| **macOS 桌面客户端** | Intel 与 Apple Silicon 通用安装包，支持多平台并行自动投递简历与深色专注辅助（首次安装拖入「应用程序」打开） | [GitHub Releases 下载](https://github.com/1yefeng/kaimian/releases/latest) ｜ [官网直链 (.dmg)](https://www.kaimian.top/Client/macOS/kaimian-1.0.30-production-universal.dmg) |
 | **开面学堂** | 全部 12 项功能的分步图文与实操演示教程、求职避坑干货专栏 | [https://www.kaimian.top/school](https://www.kaimian.top/school) |
-| **在线静态阅读版** | 本仓库图文指南网页版（方便浏览器直接检索阅读） | [https://1yefeng.github.io/kaimian-job-interview-kit/](https://1yefeng.github.io/kaimian-job-interview-kit/) |
+| **在线静态阅读版** | 本仓库图文指南网页版（方便浏览器直接检索阅读） | [https://1yefeng.github.io/kaimian/](https://1yefeng.github.io/kaimian/) |
 
 ## 二、求职 12 大真实卡点：手工硬扛 vs 开面解法总览
 

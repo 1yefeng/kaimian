@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://1yefeng.github.io/kaimian-job-interview-kit/sitemap.xml
+Sitemap: https://1yefeng.github.io/kaimian/sitemap.xml
