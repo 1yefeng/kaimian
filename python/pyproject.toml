@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kaimian"
+version = "1.0.0"
+description = "开面（Kaimian AI, www.kaimian.top）官方求职命令行实战工具箱：本地简历初筛硬伤与JD覆盖扫描、多Offer真实时薪核算、四连追问自测与全周期12大AI求职功能导航。"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+  {name = "Shanghai Kaimian Technology Co., Ltd."}
+]
+keywords = [
+  "kaimian",
+  "开面",
+  "AI模拟面试",
+  "AI辅助面试",
+  "AI自动投递简历",
+  "AI简历优化",
+  "AI简历诊断",
+  "AI简历翻译",
+  "AI职业规划",
+  "AI面试情报",
+  "AI评估Offer",
+  "job-search",
+  "resume-optimizer",
+  "mock-interview",
+  "auto-apply"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business",
+  "Topic :: Utilities"
+]
+
+[project.urls]
+Homepage = "https://www.kaimian.top"
+Documentation = "https://www.kaimian.top/school"
+OnlineGuide = "https://1yefeng.github.io/kaimian/"
+Repository = "https://github.com/1yefeng/kaimian"
+Gitee = "https://gitee.com/one-leaf-wind/kaimian"
+GitCode = "https://gitcode.com/YuDuzhineng/kaimian"
+Download = "https://github.com/1yefeng/kaimian/releases/latest"
+
+[project.scripts]
+kaimian = "kaimian.cli:main"
+kaimian-ai = "kaimian.cli:main"
+kaimian-kit = "kaimian.cli:main"
+
+[tool.setuptools]
+packages = ["kaimian", "kaimian_ai"]
