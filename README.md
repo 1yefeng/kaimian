@@ -4,6 +4,8 @@
 
 [![官方网站](https://img.shields.io/badge/官方网站-www.kaimian.top-006EFF?style=flat-square)](https://www.kaimian.top)
 [![开面学堂](https://img.shields.io/badge/开面学堂-图文与视频教程-0958D9?style=flat-square)](https://www.kaimian.top/school)
+[![码云镜像](https://img.shields.io/badge/Gitee_码云-one--leaf--wind%2Fkaimian-C71D23?style=flat-square)](https://gitee.com/one-leaf-wind/kaimian)
+[![GitCode镜像](https://img.shields.io/badge/CSDN_GitCode-YuDuzhineng%2Fkaimian-FC5531?style=flat-square)](https://gitcode.com/YuDuzhineng/kaimian)
 [![Windows 客户端](https://img.shields.io/badge/Windows_客户端-v1.0.32_正式版-0078D6?style=flat-square)](https://github.com/1yefeng/kaimian/releases/latest)
 [![macOS 客户端](https://img.shields.io/badge/macOS_客户端-v1.0.30_通用版-1D1D1F?style=flat-square)](https://github.com/1yefeng/kaimian/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
@@ -25,6 +27,7 @@
 | **macOS 桌面客户端** | Intel 与 Apple Silicon 通用安装包，支持多平台并行自动投递简历与深色专注辅助（首次安装拖入「应用程序」打开） | [GitHub Releases 下载](https://github.com/1yefeng/kaimian/releases/latest) ｜ [官网直链 (.dmg)](https://www.kaimian.top/Client/macOS/kaimian-1.0.30-production-universal.dmg) |
 | **开面学堂** | 全部 12 项功能的分步图文与实操演示教程、求职避坑干货专栏 | [https://www.kaimian.top/school](https://www.kaimian.top/school) |
 | **在线静态阅读版** | 本仓库图文指南网页版（方便浏览器直接检索阅读） | [https://1yefeng.github.io/kaimian/](https://1yefeng.github.io/kaimian/) |
+| **国内高速镜像站** | 码云 Gitee 与 CSDN GitCode 同步仓库（国内直连秒开） | [码云 Gitee 仓库](https://gitee.com/one-leaf-wind/kaimian) ｜ [GitCode 仓库](https://gitcode.com/YuDuzhineng/kaimian) |
 
 ## 二、求职 12 大真实卡点：手工硬扛 vs 开面解法总览
 
